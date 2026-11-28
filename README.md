@@ -8,14 +8,15 @@ A residents-only marketplace where neighbors in one residential community sell h
 
 ## Features
 
-- **Open browsing:** anyone can view listings and shop pages, with search, food and for-sale tabs, and a location filter.
+- **Open browsing:** anyone can view listings and shop pages, with search, food and for-sale tabs, and a searchable area filter.
 - **Ordering:** cart and checkout, pickup or delivery, payment by cash or GCash with a receipt upload, and order status tracking.
 - **Selling:** shop applications, items with photos and stock, shop branding, and an order inbox to accept, decline, prepare, and complete orders.
 - **Sales:** sales, completed orders, average order, accept rate, and best sellers, plus order export.
 - **Privacy:** a buyer's phone number is shown to the seller only after the order is accepted.
 - **Moderation:** seller approvals after a residency check, reported listings and orders, and hidden listings.
-- **Administration:** users, roles and permissions, platform statistics, and site settings.
+- **Administration:** users, roles and permissions, a managed list of areas, platform statistics, and site settings.
 - **Accounts:** sign in with username, email, or passkey, with password reset and in-app notifications.
+- **Two-factor sign-in:** optional authenticator-app codes with recovery codes, and an administrator reset for locked-out accounts.
 
 ## Built with
 
@@ -27,6 +28,10 @@ A residents-only marketplace where neighbors in one residential community sell h
 | Testing and tooling | Pest, Biome, pnpm |
 
 ## Screenshots
+
+### Area filter
+
+![Shop page with the searchable area filter open](screenshots/area-filter.png)
 
 ### Item details
 
@@ -44,9 +49,19 @@ A residents-only marketplace where neighbors in one residential community sell h
 
 ![Pending seller applications and the reports queue](screenshots/moderation.png)
 
+### Area settings
+
+![Administrator list of areas with shop and user counts](screenshots/area-settings.png)
+
 ### Login
 
 ![Sign-in page](screenshots/login.png)
+
+### Two-factor sign-in
+
+![Authenticator app setup with a QR code](screenshots/two-factor-setup.png)
+
+![Sign-in step asking for an authentication code](screenshots/two-factor-login.png)
 
 ### Phone
 
@@ -54,7 +69,7 @@ A residents-only marketplace where neighbors in one residential community sell h
 
 ## Photo credits
 
-Two food photos on the login screenshot come from Wikimedia Commons, shown cropped:
+Two food photos in the screenshots come from Wikimedia Commons, shown cropped:
 
 - [Chicken Pastil, Mar 2024](https://commons.wikimedia.org/wiki/File:Chicken_Pastil,_Mar_2024.jpg) by Ralff Nestor Nacor, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - [Traditional Filipino lumpia](https://commons.wikimedia.org/wiki/File:Traditional_Filipino_lumpia.jpg) by Irvin (PH-WC), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
